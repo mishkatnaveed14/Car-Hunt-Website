@@ -1,0 +1,113 @@
+@media only screen and (max-width: 992px) {
+
+    /* section3 start */
+    .con-section-3 {
+        flex-direction: column;
+    }
+
+    .sec3-image-1 {
+        display: block !important;
+        margin: 30px auto !important;
+
+    }
+
+    .sec3-image-2 {
+        display: none !important;
+    }
+
+    .container-sec3-1 h1,
+    .container-sec3-1 p {
+        text-align: center !important;
+        margin: auto !important;
+    }
+
+    .sec3-btn {
+        display: block;
+        margin: 0px auto !important;
+    }
+
+    /* section 3 end */
+    /* section 7 start */
+    .sec-7-container {
+        flex-direction: column !important;
+    }
+
+    .sec-7-container2 {
+        padding-top: 70px !important;
+    }
+
+    .sec-7-container2 p {
+        text-align: center;
+    }
+
+    /* section 7 end */
+    /* section10 start */
+    .section-10-container {
+        flex-direction: column !important;
+    }
+
+    .section-10-container img {
+        margin: 20px auto !important;
+    }
+
+    .section-10-container-1 {
+        text-align: center;
+        margin: auto !important;
+    }
+
+    .sec-10-mini-con {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-10-mini-con span {
+        margin-bottom: 30px;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+    }
+
+    .section-10-container {
+        flex-direction: column !important;
+    }
+
+    .section-10-container img {
+        margin: 20px auto !important;
+    }
+
+    .section-10-container-1 {
+        text-align: center;
+        margin: auto !important;
+    }
+
+    .sec-10-mini-con {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-10-mini-con span {
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        margin: 10px auto !important;
+    }
+
+    .section-10-container-1 .my-4 {
+        width: 100% !important;
+    }
+
+    .section-10-container-1 .btn {
+        display: block !important;
+        margin: auto !important;
+    }
+
+    /* secton10 end */
+}
+
+@media only screen and (max-width: 600px) {
+    .sec-4 .card {
+        text-align: center !important;
+    }
+
+    .sec-4 img {
+        margin: auto !important;
+    }
+}
